@@ -1,6 +1,6 @@
 # 网页目录
 
-共 94 个网页,点击名称打开。
+共 95 个网页,点击名称打开。
 
 各项目进展:[项目面板](https://wildrickrary-del.github.io/project-board/)
 
@@ -126,3 +126,7 @@
 - [PT 工作代理:按什么框架搭、怎样验收](https://wildrickrary-del.github.io/pt-work-agent/)
 - [文档精简:规则去重、消除矛盾并设上限](https://wildrickrary-del.github.io/doc-lean/)
 - [留存与付费的分析结构](https://wildrickrary-del.github.io/retention-structure/)
+
+## 其他(1)
+
+- [开关测试](https://wildrickrary-del.github.io/switch-test/)
