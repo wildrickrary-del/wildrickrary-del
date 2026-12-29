@@ -1,10 +1,10 @@
 # 网页目录
 
-共 94 个网页,点击名称打开。
+共 95 个网页,点击名称打开。
 
 各项目进展:[项目面板](https://wildrickrary-del.github.io/project-board/)
 
-## SP(22)
+## SP(23)
 
 - [Salvage Empire 核心玩法](https://wildrickrary-del.github.io/sp-core-gameplay/)
 - [Salvage Empire 联盟玩法](https://wildrickrary-del.github.io/sp-guild-gameplay/)
@@ -28,6 +28,7 @@
 - [Salvage Empire 各版本调整与数据效果](https://wildrickrary-del.github.io/sp-version-review/)
 - [夜莺BP 与津曼BP:解锁、奖励与购买率](https://wildrickrary-del.github.io/nightingale-case/)
 - [UR 投放路径图](https://wildrickrary-del.github.io/sp-ur-path/)
+- [合理的联盟结构](https://wildrickrary-del.github.io/guild-structure/)
 
 ## PT 与同类产品(35)
 
