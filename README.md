@@ -41,7 +41,7 @@
 - [PT 内城难度调整对留存的影响](https://wildrickrary-del.github.io/pt-difficulty/)
 - [PT:玩家在主建筑升级前后的受阻点](https://wildrickrary-del.github.io/pt-guard-monster-stuck/)
 - [玩法原型:修复堤坝填补升级等待](https://wildrickrary-del.github.io/proto-dam/)
-- [PT 案例:升级主建筑后仍打不过(玩家经过梳理)](https://wildrickrary-del.github.io/pt-camp-upgrade-event/)
+- [PT 案例:升级主建筑后仍无法取胜(玩家经过梳理)](https://wildrickrary-del.github.io/pt-camp-upgrade-event/)
 - [Last War 第 1 天](https://wildrickrary-del.github.io/lw-core-loop/)
 - [Last War 第 2 天:原始记录(账号一)](https://wildrickrary-del.github.io/lw-day2-record/)
 - [Last War 第 1 天:原始记录(账号二)](https://wildrickrary-del.github.io/lw2-day1-record/)
